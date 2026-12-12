@@ -1,7 +1,7 @@
 /* Dawn · offline app shell */
 'use strict';
 
-const CACHE = 'dawn-shell-v1';
+const CACHE = 'dawn-shell-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const ASSETS = [
   './js/util.js',
   './js/store.js',
   './js/ui.js',
+  './js/pdf.js',
   './js/views-home.js',
   './js/views-plan.js',
   './js/views-achieve.js',
